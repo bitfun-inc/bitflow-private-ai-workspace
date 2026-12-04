@@ -34,6 +34,9 @@ BitFlow is provided as a package customised for each customer and deployed on th
 - How BitFlow compares: https://cloud.koeflow.app/compare.html
 - BITFUN product page (Japanese): https://koeflow.app/
 - Company: https://www.bitfun.co.jp/
+- LinkedIn: https://www.linkedin.com/in/bit-fun-8333213a0/
+- Google Maps (BITFUN, INC., Osaka): https://www.google.com/maps?cid=17715447769061882244
+- GitHub (BITFUN, INC.): https://github.com/bitfun-inc
 
 ---
 
@@ -73,6 +76,9 @@ BitFlowは、お客様ごとにカスタマイズしたパッケージとして�
 - 機能比較（英語）: https://cloud.koeflow.app/compare.html
 - BITFUNの製品ページ: https://koeflow.app/
 - 会社サイト: https://www.bitfun.co.jp/
+- LinkedIn: https://www.linkedin.com/in/bit-fun-8333213a0/
+- Googleマップ（BITFUN株式会社）: https://www.google.com/maps?cid=17715447769061882244
+- GitHub（BITFUN株式会社）: https://github.com/bitfun-inc
 
 ---
 
