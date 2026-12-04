@@ -2,6 +2,10 @@
 
 BitFlow is a private cloud workspace for organizations that want to keep their data under their own control. It brings files, mail, calendar, contacts, notes, photos, chat and documents into one application, and BITFUN, INC. builds and deploys it for each customer on the customer's own infrastructure.
 
+![The BitFlow demo slideshow in English: eight screens, from Files to Administration](media/bitflow-demo-slideshow-en.gif)
+
+The opening slideshow of the BitFlow demo (fictional data), recorded in English. Video: [media/bitflow-demo-slideshow-en.webm](media/bitflow-demo-slideshow-en.webm).
+
 ## Features
 
 - One application for files, mail, calendar, contacts, notes, photos, chat and documents, with one sign-in and one address book.
@@ -43,6 +47,10 @@ BitFlow is provided as a package customised for each customer and deployed on th
 # BitFlow（日本語）
 
 BitFlowは、データを自社で管理したい組織のためのプライベートクラウドワークスペースです。ファイル、メール、カレンダー、連絡先、メモ、写真、チャット、文書を1つのアプリケーションにまとめ、BITFUN株式会社がお客様ごとに、お客様自身の基盤へ導入します。
+
+![BitFlowデモのスライドショー（日本語）：ファイルから管理までの8画面](media/bitflow-demo-slideshow-ja.gif)
+
+BitFlowデモ（架空のデータ）の最初に表示されるスライドショーを日本語で録画したものです。動画：[media/bitflow-demo-slideshow-ja.webm](media/bitflow-demo-slideshow-ja.webm)
 
 ## 機能
 
